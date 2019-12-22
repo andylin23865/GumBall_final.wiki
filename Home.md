@@ -10,7 +10,7 @@ Welcome to the GumBall_final wiki!
 #### maxLevel为探索最大的迷宫层数
 #### gameStatus为游戏当前状态
 #### operationLevel为当前节点操作的z轴坐标，节点小于此值则不响应操作
-##功能函数
+## 功能函数
 ### createThePropSet为创建空道具数据
 ### createTheLevelData计算所有道具位置，并写入数组
 # GameScene.swift
