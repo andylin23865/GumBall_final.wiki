@@ -1,21 +1,13 @@
 image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/1.png[游戏图标]
-游戏图标
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/1.png
 
-游戏开始界面
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/2.png
+image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/2.png[游戏开始界面]
 
-进入游戏主界面
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/3.png
+image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/3.png[进入游戏主界面]
 
-人物升级界面
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/4.png
+image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/4.png[人物升级界面]
 
-选择称号界面
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/5.png
+image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/5.png[选择称号界面]
 
-升级称号界面
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/6.png
+image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/6.png[升级称号界面]
 
-背包界面
-image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/7.png
+image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/7.png[背包界面]
