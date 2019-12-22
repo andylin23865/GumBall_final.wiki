@@ -1,5 +1,7 @@
 image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/1.png[游戏图标]
 
+游戏图标
+
 image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/2.png[游戏开始界面]
 
 image::https://github.com/andylin23865/GumBall_final/blob/master/jietu/3.png[进入游戏主界面]
