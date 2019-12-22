@@ -1,5 +1,5 @@
 Welcome to the GumBall_final wiki!
-#gameData.swift
+# gameData.swift
 ## 数据结构
 ### TheGumBallData为人物的数据
 ### dataManager为数据管理类
